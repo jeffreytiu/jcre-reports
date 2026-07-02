@@ -1,0 +1,12 @@
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202601.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202602.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202603.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202604.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202605.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202606.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202607.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202608.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202609.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202610.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202611.csv
+/jcre-reports/assets/localCSV/2025/JCRE Sale Report_DATA_202612.csv
