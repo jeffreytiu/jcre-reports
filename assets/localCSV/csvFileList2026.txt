@@ -8,3 +8,4 @@
 /jcre-reports/assets/localCSV/2026/JCRE Sale Report_DATA_202608.csv
 /jcre-reports/assets/localCSV/2026/JCRE Sale Report_DATA_202609.csv
 /jcre-reports/assets/localCSV/2026/JCRE Sale Report_DATA_202610.csv
+/jcre-reports/assets/localCSV/2026/JCRE Sale Report_DATA_202611.csv
